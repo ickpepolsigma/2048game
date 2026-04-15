@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>2048</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>2048</h1>
+            <div class="scores">
+                <div class="score-box">
+                    <span class="label">SCORE</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="score-box">
+                    <span class="label">BEST</span>
+                    <span id="best-score">0</span>
+                </div>
+                <div class="size-indicator" id="size-indicator">4×4</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="new-game-btn" onclick="game.newGame()">New Game</button>
+            <button class="home-btn" onclick="window.location.href='home.html'">Home</button>
+            <button class="export-btn" onclick="game.exportScores()">Export Scores</button>
+            <input type="file" id="import-file" style="display:none" accept=".json" onchange="game.importScores(this)">
+            <button class="import-btn" onclick="document.getElementById('import-file').click()">Import Scores</button>
+        </div>
+
+        <div class="game-container" id="game-container">
+            <div class="grid-background" id="grid-background"></div>
+            <div class="tile-container" id="tile-container"></div>
+            <div class="game-message" id="game-message">
+                <p></p>
+                <button onclick="game.newGame()">Try Again</button>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <p><strong>HOW TO PLAY:</strong> Use arrow keys (desktop), swipe (mobile/tablet), or click & drag (desktop
+                mouse) to move tiles. When two tiles with the same number touch, they merge into one!</p>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>

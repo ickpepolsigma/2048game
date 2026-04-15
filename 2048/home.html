@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>2048 - Select Grid Size</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .home-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .home-title {
+            font-size: 80px;
+            font-weight: bold;
+            color: #776e65;
+            margin-bottom: 40px;
+        }
+
+        .size-buttons {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            max-width: 400px;
+            width: 100%;
+        }
+
+        .size-btn {
+            background: #8f7a66;
+            color: #f9f6f2;
+            border: none;
+            border-radius: 6px;
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .size-btn:hover {
+            background: #9f8a76;
+        }
+
+        .size-btn.selected {
+            background: #edc22e;
+            color: #776e65;
+        }
+
+        @media screen and (max-width: 768px) {
+            .home-title {
+                font-size: 60px;
+                margin-bottom: 30px;
+            }
+
+            .size-buttons {
+                gap: 12px;
+                max-width: 350px;
+            }
+
+            .size-btn {
+                padding: 18px;
+                font-size: 22px;
+            }
+        }
+
+        @media screen and (max-width: 520px) {
+            .home-title {
+                font-size: 50px;
+                margin-bottom: 25px;
+            }
+
+            .size-buttons {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+                max-width: 300px;
+            }
+
+            .size-btn {
+                padding: 15px;
+                font-size: 18px;
+            }
+        }
+
+        @media screen and (max-width: 380px) {
+            .home-title {
+                font-size: 40px;
+            }
+
+            .size-buttons {
+                max-width: 280px;
+            }
+
+            .size-btn {
+                padding: 12px;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="home-container">
+        <h1 class="home-title">2048</h1>
+        <div class="size-buttons">
+            <button class="size-btn" onclick="window.location.href='game.html?size=2'">2x2</button>
+            <button class="size-btn" onclick="window.location.href='game.html?size=3'">3x3</button>
+            <button class="size-btn" onclick="window.location.href='game.html?size=4'">4x4</button>
+            <button class="size-btn" onclick="window.location.href='game.html?size=5'">5x5</button>
+            <button class="size-btn" onclick="window.location.href='game.html?size=6'">6x6</button>
+            <button class="size-btn" onclick="window.location.href='game.html?size=7'">7x7</button>
+            <button class="size-btn" onclick="window.location.href='game.html?size=8'">8x8</button>
+            <button class="size-btn" onclick="window.location.href='game.html?size=9'">9x9</button>
+        </div>
+        <p style="margin-top: 30px; color: #776e65; text-align: center;">
+            <strong>Select a grid size to play!</strong>
+        </p>
+    </div>
+</body>
+
+</html>
